@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Event Registration Form</title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+ 
+<body>
+ 
+  <div class="form-card">
+ 
+    <h1>Club Registration Form</h1>
+ 
+    <p>
+      Fill in the form to register for the school clubs and generate your event pass. Make sure to atleast pick one.
+    </p>
+ 
+    <form id="eventForm">
+ 
+      <label for="studentName">Student Name</label>
+      <input
+        type="text"
+        id="studentName"    
+        required
+        minlength="3"
+        placeholder="Enter your name"
+      >
+ 
+      <label for="email">Email Address</label>
+      <input
+        type="email"
+        id="email"
+        required
+        placeholder="Enter your email"
+      >
+ 
+      <label for="age">Age</label>
+      <input
+        type="number"
+        id="age"
+        required
+        min="8"
+        max="18"
+        placeholder="Enter your age"
+      >
+      <source src="script.js">
+ 
+      <label for="eventName">Choose Event</label>
+      <select id="eventName" required>
+        <option value="">Select a club</option>
+        <option value="Science Fair">Basketball club</option>
+        <option value="Coding Workshop">Coding club</option>
+        <option value="Art Competition">Art club</option>
+        <option value="Sports Day">Music club</option>
+      </select>
+      <button type="button" onclick="registerEvent()">Register Now</button>
+ 
+    </form>
+ 
+    <div id="feedback">
+      Waiting for registration...
+    </div>
+  </div> 
+  <footer class="footer">
+      <p>© 2026 SpinifexSchool Club Registration. All rights reserved.</p>
+    </footer>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/sclXI-087Qg?si=t3M59jDFhLG6OtCo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <!-- why is the video not displaying? -->
+</body>
+</html>
